@@ -12,15 +12,19 @@ Files: `slides/wystak-launch-01.png` to `-05.png`. Rebuild with `python3 wystak/
 
 ## Caption
 
-Nobody is downloading your café's app. Not one regular.
+Your regulars already have the one app they need for loyalty. It came with their phone.
 
-They don't need to. Wystak puts your loyalty pass in Apple Wallet and Google Wallet. Customers tap the stand or scan the QR at your counter and they're a member, no app. Points land on their lock screen seconds after they pay, and you see who keeps coming back and who quietly stopped.
+It's the wallet. Wystak puts your café's loyalty pass in Apple Wallet and Google Wallet, right next to their boarding passes and tickets.
 
-Built for India's cafés, restaurants and shops.
+Customers tap the stand or scan the QR at your counter, and they're a member. No app to download, nothing to delete later.
 
-DM us "STACK" to bring Wystak to your counter.
+Points land on their lock screen seconds after they pay. And you finally see who keeps coming back, and who quietly stopped.
 
-#cafeowners #restaurantbusiness #customerloyalty
+Built for café owners, restaurants and shops across India.
+
+DM us STACK and we will set up your counter.
+
+#cafeowners #restaurantbusiness #customerloyalty #smallbusinessindia
 
 ## Cover alt text
 
