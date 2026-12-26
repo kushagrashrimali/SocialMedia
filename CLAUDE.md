@@ -7,6 +7,9 @@ This repo holds WYSTAK's marketing reels: scripts and brand files in `wystak/`, 
 ```
 wystak/
   brand/                  logo files (never redraw)
+  WYSTAK-SOCIAL-MEDIA/    all NEW posts, by category (see below)
+    01-Educate-and-Inform/ … 05-Festival-Greetings/   README.md + Posts/<YYYY-MM>-<format>-<topic>/
+    CONTENT-GUIDELINES.md master rules: categories, formats, workflow, hooks, retention test
   instagram/
     carousels/<name>/     one folder per carousel: build.py, assets/, slides/ (final PNGs), copy.md (slide copy, caption, alt text)
     carousels/_common/    shared render helpers
@@ -19,6 +22,17 @@ videos/<name>/            reel and film projects (HyperFrames)
 ```
 
 Each post folder's name says the topic (`launch`, `grocery`, `salon`). Finals go in git; drafts do not.
+
+## Content system (applies to every new post)
+
+Read `wystak/WYSTAK-SOCIAL-MEDIA/CONTENT-GUIDELINES.md` and the category's `README.md` before any new post. For every new post request, before designing anything:
+
+1. Ask in one short question which **category** (1 Educate & Inform, 2 Product & Features, 3 Case Studies & Success Stories, 4 Promotional & Campaigns, 5 Festival Greetings) and which **format** (Reel, Carousel, Story, Single image). Ask every time, even if the last post was the same.
+2. Ask only for what is still missing (topic, objective, offer, assets, real facts).
+3. Present at least three genuinely different creative directions with hooks (scored with `ig-reel/hookscore.py`) and let the user pick.
+4. Then follow the reel, post or LinkedIn process below, run the retention test from the guidelines before the final, and save finals in `<category>/Posts/<YYYY-MM>-<format>-<topic>/` (never overwrite; add `-v2`). Reel projects still live in `videos/<name>/`.
+
+Posts made before this system stay in `wystak/instagram/` and `wystak/linkedin/`; the guidelines list which category each belongs to. Don't move them without asking.
 
 ## Reel process (follow for every new reel)
 
