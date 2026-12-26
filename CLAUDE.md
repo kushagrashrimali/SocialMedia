@@ -19,7 +19,7 @@ Each post folder's name says the date, format and topic (`2027-01-carousel-why-r
 
 ## Content system (applies to every new post)
 
-Read `wystak/WYSTAK-SOCIAL-MEDIA/CONTENT-GUIDELINES.md` and the category's `README.md` before any new post. For every new post request, before designing anything:
+Read `wystak/WYSTAK-SOCIAL-MEDIA/CONTENT-GUIDELINES.md`, the category's `README.md` and `wystak/WYSTAK-SOCIAL-MEDIA/MARKETING-PLAYBOOK.md` (sourced case studies, loyalty psychology, India facts, platform notes, hook bank) before any new post. Only facts marked Verified there go into posts, with the source in the truth check; add new research to the playbook. For every new post request, before designing anything:
 
 1. Ask in one short question which **category** (1 Educate & Inform, 2 Product & Features, 3 Case Studies & Success Stories, 4 Promotional & Campaigns, 5 Festival Greetings) and which **format** (Reel, Carousel, Story, Single image). Ask every time, even if the last post was the same.
 2. Ask only for what is still missing (topic, objective, offer, assets, real facts).
