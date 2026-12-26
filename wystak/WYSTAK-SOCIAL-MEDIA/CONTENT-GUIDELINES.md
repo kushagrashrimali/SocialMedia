@@ -106,6 +106,9 @@ The aim is to make people stop scrolling, stay, and remember Wystak.
 | LinkedIn: Nobody is downloading your café's app | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/nobody-downloads-your-app/` | 04 Promotional |
 | LinkedIn: One pass, both wallets | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/one-pass-both-wallets/` | 02 Product & Features |
 | LinkedIn: Regulars without an app (myth) | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/regulars-without-an-app/` | 02 Product & Features (myth-busting opener, product answer) |
+| Pre-launch teaser single posts (torn paper, billboard v1-v4, post 2) | `00-Old-Posts/instagram/single-posts/prelaunch*/` | 04 Promotional (pre-launch awareness) |
+| LinkedIn: pre-launch teaser | `00-Old-Posts/linkedin/prelaunch-teaser/` | 04 Promotional (pre-launch awareness) |
+| Palm-tree reveal film | `videos/wystak-palm-reveal/`, `00-Old-Posts/instagram/reels/finals/wystak-palm-reveal.mp4` | 04 Promotional (brand reveal) |
 | Launch reel | `videos/wystak-launch-reel/`, `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/finals/wystak-launch-reel.mp4` | 04 Promotional |
 | Launch intro film | `videos/wystak-launch-intro/`, `reels/finals/launch-intro/` | 04 Promotional |
 | Hype reel (no voiceover) | `videos/wystak-hype-reel/` | 04 Promotional |
@@ -113,4 +116,4 @@ The aim is to make people stop scrolling, stay, and remember Wystak.
 | Loyalty evolution reel | `videos/loyalty-evolution-reel/`, `reels/finals/loyalty-evolution-reel.mp4` | 01 Educate & Inform (with a Wystak payoff) |
 | Merchant advice reel (script only) | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/scripts/loyalty-merchant-advice-reel.md` | 01 Educate & Inform |
 
-Gaps so far: nothing yet in 03 Case Studies or 05 Festival Greetings, and Promotional is heavy, so the next posts should lean to Educate, Case Studies and festivals.
+Gaps so far: nothing yet in 03 Case Studies or 05 Festival Greetings, and Promotional holds most posts so far, so the next posts should lean to Educate, Case Studies and festivals.

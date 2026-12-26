@@ -1,7 +1,7 @@
 # LinkedIn post: pre-launch teaser (single image, 1080×1350)
 
 Status: final. Image: `wystak-prelaunch-teaser-1080x1350.png`. It's the same image as the Instagram post, rebuilt with
-`python3 build.py --feed` in `wystak/instagram/single-posts/prelaunch-billboard-v4/`. Upload the PNG, paste the post text,
+`python3 build.py --feed` in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/single-posts/prelaunch-billboard-v4/`. Upload the PNG, paste the post text,
 then add the first comment.
 
 ## Image

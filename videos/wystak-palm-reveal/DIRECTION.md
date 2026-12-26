@@ -30,7 +30,7 @@ The trees were always a W; nature just finishes the thought.
 
 ## The film as built (v1)
 
-The delivered film (`wystak/instagram/reels/finals/wystak-palm-reveal.mp4`) is rendered frame by frame from the storyboard pipeline, not by a video model.
+The delivered film (`wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/finals/wystak-palm-reveal.mp4`) is rendered frame by frame from the storyboard pipeline, not by a video model.
 
 - **Render:** `film/render_film.py` renders 300 frames at 1080 × 1080, 30 fps (about 25 minutes on four cores).
 - **Sound:** `sound/make_sound.py` makes the sound.
