@@ -6,7 +6,7 @@ Type: Poppins. Palette: charcoal-navy ground, a white and teal glowing pass, tea
 """
 import sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent.parent / "instagram" / "carousels" / "_common"))
+sys.path.insert(0, str(HERE.parents[2] / "_common"))
 from common import RESET, render
 
 CSS = RESET + """

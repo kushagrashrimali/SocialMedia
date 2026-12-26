@@ -11,15 +11,18 @@ wystak/WYSTAK-SOCIAL-MEDIA/
   03-Case-Studies-and-Success-Stories/  README.md, Posts/
   04-Promotional-and-Campaigns/         README.md, Posts/
   05-Festival-Greetings/                README.md, Posts/
+  00-Old-Posts/                         posts made before this system (reference only)
+  _common/                              shared slide renderer (common.py)
   CONTENT-GUIDELINES.md                 this file
+  MARKETING-PLAYBOOK.md                 researched loyalty case studies, psychology and platform notes
 ```
 
 - Every new post gets its own folder: `<category>/Posts/<YYYY-MM>-<format>-<topic>/`, for example `01-Educate-and-Inform/Posts/2027-01-carousel-why-regulars-stop/`. Format is one of `reel`, `carousel`, `story`, `single`.
 - The folder holds everything for that post: `build.py` (or the HyperFrames project link for a reel), `assets/`, the finals (`slides/`, `frames/` or the MP4), and `copy.md` with the copy, caption, alt text, LinkedIn text if any, and the truth check.
 - Never overwrite a post. If a folder name exists, add `-v2`, `-v3`.
-- A reel's HyperFrames project still lives in `videos/<name>/` (it needs its own package setup). The post folder holds the script, `copy.md`, the final MP4 or a note pointing to `wystak/instagram/reels/finals/`.
-- A post built from the shared carousel renderer points its `build.py` at `wystak/instagram/carousels/_common/` (`sys.path.insert(0, str(ROOT / "wystak/instagram/carousels/_common"))`).
-- Posts made before this system stay where they are (see section 7). They are not moved without the user's say-so.
+- A reel's HyperFrames project still lives in `videos/<name>/` (it needs its own package setup). The post folder holds the script, `copy.md`, the final MP4 or a note pointing to `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/finals/`.
+- A post built from the shared renderer points its `build.py` at `_common/`: from `<category>/Posts/<post>/build.py` that is `sys.path.insert(0, str(HERE.parents[2] / "_common"))`.
+- Posts made before this system are in `00-Old-Posts/` (section 7). They are reference only; new posts never go there.
 
 ## 2. The five categories
 
@@ -91,23 +94,23 @@ The aim is to make people stop scrolling, stay, and remember Wystak.
 7. Is it relevant to merchants (or the LinkedIn audience)?
 8. Does it feel fresh next to the last few posts?
 
-## 7. Existing posts by category (not moved)
+## 7. Old posts by category (in `00-Old-Posts/`)
 
 | Post | Where it lives | Category |
 |---|---|---|
-| Launch carousel, object style ("Nobody is downloading your café's app") | `wystak/instagram/carousels/launch/` | 04 Promotional |
-| Launch carousel v1, phone mockups (8 slides) | `wystak/instagram/carousels/launch-v1/` | 04 Promotional |
-| Grocery carousel ("Your store is not on their list") | `wystak/instagram/carousels/grocery/` | 04 Promotional (merchant acquisition, grocery) |
-| Salon carousel ("When did your clients last visit?") | `wystak/instagram/carousels/salon/` | 04 Promotional (merchant acquisition, salons) |
-| LinkedIn: Introducing Wystak | `wystak/linkedin/introducing-wystak/` | 04 Promotional (launch) |
-| LinkedIn: Nobody is downloading your café's app | `wystak/linkedin/nobody-downloads-your-app/` | 04 Promotional |
-| LinkedIn: One pass, both wallets | `wystak/linkedin/one-pass-both-wallets/` | 02 Product & Features |
-| LinkedIn: Regulars without an app (myth) | `wystak/linkedin/regulars-without-an-app/` | 02 Product & Features (myth-busting opener, product answer) |
-| Launch reel | `videos/wystak-launch-reel/`, `wystak/instagram/reels/finals/wystak-launch-reel.mp4` | 04 Promotional |
+| Launch carousel, object style ("Nobody is downloading your café's app") | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/launch/` | 04 Promotional |
+| Launch carousel v1, phone mockups (8 slides) | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/launch-v1/` | 04 Promotional |
+| Grocery carousel ("Your store is not on their list") | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/grocery/` | 04 Promotional (merchant acquisition, grocery) |
+| Salon carousel ("When did your clients last visit?") | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/salon/` | 04 Promotional (merchant acquisition, salons) |
+| LinkedIn: Introducing Wystak | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/introducing-wystak/` | 04 Promotional (launch) |
+| LinkedIn: Nobody is downloading your café's app | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/nobody-downloads-your-app/` | 04 Promotional |
+| LinkedIn: One pass, both wallets | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/one-pass-both-wallets/` | 02 Product & Features |
+| LinkedIn: Regulars without an app (myth) | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/regulars-without-an-app/` | 02 Product & Features (myth-busting opener, product answer) |
+| Launch reel | `videos/wystak-launch-reel/`, `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/finals/wystak-launch-reel.mp4` | 04 Promotional |
 | Launch intro film | `videos/wystak-launch-intro/`, `reels/finals/launch-intro/` | 04 Promotional |
 | Hype reel (no voiceover) | `videos/wystak-hype-reel/` | 04 Promotional |
 | iPhone reel (McDonald's-style rhythm) | `videos/wystak-iphone-reel/` | 02 Product & Features |
 | Loyalty evolution reel | `videos/loyalty-evolution-reel/`, `reels/finals/loyalty-evolution-reel.mp4` | 01 Educate & Inform (with a Wystak payoff) |
-| Merchant advice reel (script only) | `wystak/instagram/reels/scripts/loyalty-merchant-advice-reel.md` | 01 Educate & Inform |
+| Merchant advice reel (script only) | `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/scripts/loyalty-merchant-advice-reel.md` | 01 Educate & Inform |
 
 Gaps so far: nothing yet in 03 Case Studies or 05 Festival Greetings, and Promotional is heavy, so the next posts should lean to Educate, Case Studies and festivals.

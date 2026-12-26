@@ -1,6 +1,6 @@
 # LinkedIn post: "Nobody is downloading your café's app." (image or document carousel)
 
-Status: final text. Visual: the Instagram launch post, `wystak/instagram/carousels/launch/slides/wystak-launch-01.png` (single image) or all five slides as a PDF document carousel.
+Status: final text. Visual: the Instagram launch post, `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/launch/slides/wystak-launch-01.png` (single image) or all five slides as a PDF document carousel.
 
 ## Post text
 

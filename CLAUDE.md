@@ -10,18 +10,12 @@ wystak/
   WYSTAK-SOCIAL-MEDIA/    all NEW posts, by category (see below)
     01-Educate-and-Inform/ … 05-Festival-Greetings/   README.md + Posts/<YYYY-MM>-<format>-<topic>/
     CONTENT-GUIDELINES.md master rules: categories, formats, workflow, hooks, retention test
-  instagram/
-    carousels/<name>/     one folder per carousel: build.py, assets/, slides/ (final PNGs), copy.md (slide copy, caption, alt text)
-    carousels/_common/    shared render helpers
-    single-posts/<name>/  single-image posts
-    reels/finals/         delivered reel MP4s
-    reels/scripts/        reel voiceover scripts
-  linkedin/<name>/        LinkedIn posts (post.md plus the final image, PDF or MP4)
-  x/<name>/               X (Twitter) posts
+    _common/              shared slide renderer (common.py) for every post's build.py
+    00-Old-Posts/         everything made before the category system (instagram/, linkedin/, x/), kept as reference
 videos/<name>/            reel and film projects (HyperFrames)
 ```
 
-Each post folder's name says the topic (`launch`, `grocery`, `salon`). Finals go in git; drafts do not.
+Each post folder's name says the date, format and topic (`2027-01-carousel-why-regulars-stop`). Finals go in git; drafts do not.
 
 ## Content system (applies to every new post)
 
@@ -32,7 +26,7 @@ Read `wystak/WYSTAK-SOCIAL-MEDIA/CONTENT-GUIDELINES.md` and the category's `READ
 3. Present at least three genuinely different creative directions with hooks (scored with `ig-reel/hookscore.py`) and let the user pick.
 4. Then follow the reel, post or LinkedIn process below, run the retention test from the guidelines before the final, and save finals in `<category>/Posts/<YYYY-MM>-<format>-<topic>/` (never overwrite; add `-v2`). Reel projects still live in `videos/<name>/`.
 
-Posts made before this system stay in `wystak/instagram/` and `wystak/linkedin/`; the guidelines list which category each belongs to. Don't move them without asking.
+Posts made before this system live in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/` (instagram carousels, reel finals and scripts, LinkedIn posts). They are reference only: never add new posts there. The guidelines list which category each one belongs to.
 
 ## Reel process (follow for every new reel)
 
@@ -49,7 +43,7 @@ Posts made before this system stay in `wystak/instagram/` and `wystak/linkedin/`
 3. **Draft sheet, then stop.** Render all slides and send one contact sheet showing every slide side by side. The user marks what to change; revise until they're happy.
 4. **Final after "go".** Export the final 1080×1350 PNGs (1080×1080 if a square post is asked for), save the copy file with the caption and alt text, commit, and send the files.
 
-Posts reuse the system in `wystak/instagram/carousels/` (HTML slides rendered by headless Chromium through `_common/common.py`; `launch/`, `grocery/` and `salon/` are the current object-style posts, and `launch-v1/` is the older phone-mockup launch carousel). See the object-style lessons below for the design direction.
+Posts reuse the slide system (HTML rendered by headless Chromium through `wystak/WYSTAK-SOCIAL-MEDIA/_common/common.py`); the examples are in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/` ( `launch/`, `grocery/` and `salon/` are the current object-style posts, and `launch-v1/` is the older phone-mockup launch carousel). See the object-style lessons below for the design direction.
 
 Commit and push without asking, but only what is worth keeping: reusable scripts, templates and the lessons below. Do not commit every reel render, draft, voice take or intermediate media; send those to the user as files instead.
 
@@ -59,12 +53,12 @@ The LinkedIn audience is wider than Instagram's: merchants first, plus investors
 
 1. **Brief.** The user sends the goal (launch, insight or opinion, product explainer, milestone, hiring, event), the format or "you pick", references (screenshots or a PDF of LinkedIn posts or pages they like) and any real facts they're happy to share.
 2. **Post text, then stop.** Send 2 or 3 hook options (scored with `ig-reel/hookscore.py`), the full post text, the hashtags and a first comment. For visual posts, also send the slide or image plan. The user edits or approves.
-3. **Visual draft, then stop.** For image, document or video posts, render drafts in the Wystak look (reuse `wystak/instagram/carousels/_common/common.py` and a carousel's `build.py`, and adapt the sizes) and send a preview sheet. Revise until the user is happy. Text-only posts skip this step.
-4. **Final after "go".** Export the final file (PNG for an image, a PDF combining all pages for a document carousel, MP4 for video). Save `post.md` with the post text, hashtags, first comment, alt text and a short reshare line for each founder. Everything goes in `wystak/linkedin/<name>/`; commit and push.
+3. **Visual draft, then stop.** For image, document or video posts, render drafts in the Wystak look (reuse `wystak/WYSTAK-SOCIAL-MEDIA/_common/common.py` and a carousel's `build.py`, and adapt the sizes) and send a preview sheet. Revise until the user is happy. Text-only posts skip this step.
+4. **Final after "go".** Export the final file (PNG for an image, a PDF combining all pages for a document carousel, MP4 for video). Save `post.md` with the post text, hashtags, first comment, alt text and a short reshare line for each founder. Everything goes in the category's `Posts/<YYYY-MM>-<format>-<topic>/` folder (a `linkedin/` subfolder when the post also has an Instagram version); commit and push.
 
 ## Inputs from the user
 
-The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs and photos into `inbox/<date-topic>/` (git-ignored) and points to them with `@inbox/...`. Watch videos by extracting frames and audio with ffmpeg. Put finished outputs in the `wystak/` folders below and `videos/<name>/` (reel projects), and tell the user each file's path. For a new carousel, copy `wystak/instagram/carousels/salon/` to `wystak/instagram/carousels/<name>/`, rename its type and objects (never reuse a post's design), and edit its `build.py`. User-facing steps are in `SETUP.md`, Part B.
+The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs and photos into `inbox/<date-topic>/` (git-ignored) and points to them with `@inbox/...`. Watch videos by extracting frames and audio with ffmpeg. Put finished outputs in the category's `Posts/` folder and `videos/<name>/` (reel projects), and tell the user each file's path. For a new carousel, copy `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/salon/` to `wystak/WYSTAK-SOCIAL-MEDIA/<category>/Posts/<YYYY-MM>-carousel-<topic>/`, point its `sys.path` line at `wystak/WYSTAK-SOCIAL-MEDIA/_common` (from a post folder that is `HERE.parents[2] / "_common"`), rename its type and objects (never reuse a post's design), and edit its `build.py`. User-facing steps are in `SETUP.md`, Part B.
 
 ## Brand and content rules
 
@@ -140,7 +134,7 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 
 ## Lessons from the object-style launch post (Instagram design direction)
 
-- Project: `wystak/instagram/carousels/launch/` (`build.py`). The user's references were agency posts from Pinterest. This is the design thinking to keep for every Instagram post:
+- Project: `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/launch/` (`build.py`). The user's references were agency posts from Pinterest. This is the design thinking to keep for every Instagram post:
   - one real-world object carries each slide's idea (a delete dialog, a newspaper, a counter stand, an order pad, an envelope), drawn in code;
   - huge condensed capitals with one handwritten accent word, plus a small sans for the line under it;
   - one bold ground per slide, warm paper in between, with grain, real shadows, halftone cut-outs, highlighter tape and hand-drawn arrows or circles;

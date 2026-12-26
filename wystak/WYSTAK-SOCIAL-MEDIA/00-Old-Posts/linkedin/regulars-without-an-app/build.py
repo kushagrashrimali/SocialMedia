@@ -6,7 +6,7 @@ ellipse around one word and a small italic serif line. Type: Inter Black, DM Ser
 """
 import sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent.parent / "instagram" / "carousels" / "_common"))
+sys.path.insert(0, str(HERE.parents[2] / "_common"))
 from common import RESET, render
 
 CSS = RESET + """

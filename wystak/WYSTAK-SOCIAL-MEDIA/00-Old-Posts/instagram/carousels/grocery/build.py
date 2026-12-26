@@ -7,7 +7,7 @@ Objects: a shopping list on a fridge door, a swing tag, a card machine, a khata 
 """
 import sys, pathlib
 HERE = pathlib.Path(__file__).resolve().parent
-sys.path.insert(0, str(HERE.parent / "_common"))
+sys.path.insert(0, str(HERE.parents[3] / "_common"))
 from common import RESET, qr, nfc, arrow, render
 
 CSS = RESET + """
