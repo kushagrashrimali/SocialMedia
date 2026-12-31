@@ -1,0 +1,56 @@
+// Clay style: four small 3D sets, drawn once. Bundle: npx esbuild clay.js --bundle --minify --outfile=clay.bundle.js
+import * as T from 'three';
+import { RoundedBoxGeometry } from 'three/examples/jsm/geometries/RoundedBoxGeometry.js';
+import { RoomEnvironment } from 'three/examples/jsm/environments/RoomEnvironment.js';
+const n = window.SCENE, BG = { 1: '#2f9be8', 2: '#7b3fd0', 3: '#ffa63d', 4: '#a9ead9' }[n];
+const r = new T.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); r.setSize(1080, 1350); r.shadowMap.enabled = true; r.shadowMap.type = T.VSMShadowMap; r.toneMapping = T.NoToneMapping;
+document.body.prepend(r.domElement); const holder = document.querySelector('.slide'); (holder || document.body).prepend(r.domElement);
+document.addEventListener('DOMContentLoaded', () => document.querySelector('.slide').prepend(r.domElement));
+const s = new T.Scene(); s.background = new T.Color(BG); s.environment = new T.PMREMGenerator(r).fromScene(new RoomEnvironment(), .04).texture; s.environmentIntensity = .42;
+const cam = new T.PerspectiveCamera(26, 1080 / 1350, .1, 100); { const [d, c] = { 1: [25.5, 4.5], 2: [25, 3.7], 3: [28.5, 4.5], 4: [26, 4.3] }[n]; cam.position.set(0, c + 2.4, d); cam.lookAt(0, c, 0); }
+const key = new T.DirectionalLight('#fff4e6', 1.75); key.position.set(-6, 11, 9); key.castShadow = true; key.shadow.mapSize.set(2048, 2048); Object.assign(key.shadow.camera, { left: -9, right: 9, top: 10, bottom: -4 }); key.shadow.radius = 9; key.shadow.blurSamples = 20; key.shadow.bias = -.0005; s.add(key, new T.HemisphereLight('#ffffff', BG, .5));
+const rim = new T.DirectionalLight('#ffffff', .8); rim.position.set(7, 5, -5); s.add(rim);
+const cv = document.createElement('canvas'); cv.width = cv.height = 256; const g = cv.getContext('2d'); let sd = 5; const R = () => (sd = (sd * 16807) % 2147483647) / 2147483647;
+g.fillStyle = '#808080'; g.fillRect(0, 0, 256, 256); for (let i = 0; i < 420; i++) { const x = R() * 256, y = R() * 256, q = 6 + R() * 22, v = R() > .5 ? 255 : 0, gr = g.createRadialGradient(x, y, 0, x, y, q); gr.addColorStop(0, `rgba(${v},${v},${v},.16)`); gr.addColorStop(1, `rgba(${v},${v},${v},0)`); g.fillStyle = gr; g.fillRect(x - q, y - q, q * 2, q * 2); }
+const bump = new T.CanvasTexture(cv); bump.wrapS = bump.wrapT = T.RepeatWrapping;
+const M = (c, o = {}) => new T.MeshPhysicalMaterial({ color: c, roughness: .5, clearcoat: .25, clearcoatRoughness: .5, bumpMap: bump, bumpScale: 1.6, ...o });
+const add = (geo, m, x = 0, y = 0, z = 0, p = s, rot) => { const k = new T.Mesh(geo, typeof m === 'string' ? M(m) : m); k.position.set(x, y, z); if (rot) k.rotation.set(...rot); k.castShadow = k.receiveShadow = true; p.add(k); return k; };
+const box = (w, h, d, q = .18) => new RoundedBoxGeometry(w, h, d, 8, Math.min(q, w / 2.01, h / 2.01, d / 2.01)); const ball = q => new T.SphereGeometry(q, 48, 32); const cyl = (a, b, h) => new T.CylinderGeometry(a, b, h, 64);
+// seamless set: floor curving into the wall
+const pts = [[-30, 9], [-30, 0]]; { const sh = new T.Shape(); sh.moveTo(14, 0); sh.lineTo(-3, 0); sh.quadraticCurveTo(-7, 0, -7, 4); sh.lineTo(-7, 24); sh.lineTo(-7.2, 24); sh.lineTo(-7.2, -.2); sh.lineTo(14, -.2); const ge = new T.ExtrudeGeometry(sh, { depth: 60, bevelEnabled: false, curveSegments: 40 }); const f = add(ge, new T.MeshStandardMaterial({ color: BG, roughness: 1, envMapIntensity: .5 }), -30, 0, 0); f.rotation.y = -Math.PI / 2; f.position.set(30, n === 1 ? 0 : -8, 0); f.castShadow = false; }
+const grp = (x, y, z, ry = 0, sc = 1) => { const k = new T.Group(); k.position.set(x, y, z); k.rotation.y = ry; k.scale.setScalar(sc); s.add(k); return k; };
+function qr(p, size, seed, c, z) { let q = seed; const rr = () => (q = (q * 16807) % 2147483647) / 2147483647; const N = 13, m = size / N, mat = M(c); const f = (x, y) => (x < 4 && y < 4) || (x > 8 && y < 4) || (x < 4 && y > 8); for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) if (!f(x, y) && rr() > .5) add(box(m * .96, m * .96, .1, .03), mat, (x - 6) * m, (6 - y) * m, z, p); for (const [x, y] of [[1, 1], [11, 1], [1, 11]]) { const cx = (x - 6) * m, cy = (6 - y) * m; for (const [w, h, dx, dy] of [[3.2, .7, 0, 1.25], [3.2, .7, 0, -1.25], [.7, 3.2, 1.25, 0], [.7, 3.2, -1.25, 0]]) add(box(w * m, h * m, .1, .04), mat, cx + dx * m, cy + dy * m, z, p); add(box(m * 1.1, m * 1.1, .1, .04), mat, cx, cy, z, p); } }
+const arcs = (p, c, x, y, z, k = 1) => [.3, .58, .86].forEach(q => add(new T.TorusGeometry(q * k, .075 * k, 16, 40, 1.7), c, x, y, z, p, [0, 0, -.85]));
+if (n === 1) {
+  const pts = new T.EllipseCurve(0, 0, 2.55, 3.05); const ring = new T.CatmullRomCurve3(pts.getPoints(60).slice(0, -1).map(p => new T.Vector3(p.x, p.y, 0)), true); add(new T.TubeGeometry(ring, 160, .78, 32, true), '#ffcf2e', 0, 3.35, -1.6);
+  const c = grp(0, 0, 2.2, -.42, .98); add(box(3.5, .95, 1.9, .42), '#f2433d', 0, .95, 0, c); add(box(2.0, 1.0, 1.6, .42), '#f2433d', -.15, 1.75, 0, c); add(box(1.72, .62, 1.68, .2), '#bfe9ff', -.15, 1.8, 0, c); add(box(.16, .8, 1.72, .06), '#f2433d', -.15, 1.8, 0, c);
+  for (const x of [-1.08, 1.08]) for (const z of [-.86, .86]) { add(cyl(.5, .5, .42), '#262338', x, .5, z, c, [Math.PI / 2, 0, 0]); add(cyl(.22, .22, .48), '#fff3da', x, .5, z, c, [Math.PI / 2, 0, 0]); }
+  for (const z of [-.6, .6]) add(ball(.2), '#fff3b0', 1.7, 1.05, z, c); add(box(.2, .22, 1.7, .1), '#fff3da', 1.76, .66, 0, c);
+  const foam = M('#ffffff', { roughness: .3 }); for (let i = 0; i < 64; i++) { const a = R() * 6.28, q = 1.9 + R() * 2.1, z = 2.2 + Math.sin(a) * q * .62; add(ball(.22 + R() * .36), foam, Math.cos(a) * q, .12 + R() * .25, z); } for (let i = 0; i < 17; i++) add(ball(.17 + R() * .24), foam, -1 + R() * 1.7, 2.3 + R() * .22, 1.9 + R() * .9);
+  const bub = new T.MeshPhysicalMaterial({ color: '#e8f8ff', roughness: .05, transparent: true, opacity: .42, clearcoat: 1 }); for (const [x, y, q] of [[-3.0, 5.6, .32], [3.1, 6.1, .24], [3.3, 3.6, .4], [-3.4, 3.4, .22], [.5, 4.4, .2], [-.7, 5.0, .13]]) add(ball(q), bub, x, y, .6);
+}
+if (n === 2) {
+  add(box(9.0, 8, 3.4, .4), '#f7c98b', 0, -3.0, .6); add(box(9.8, .4, 3.8, .2), '#fff0d6', 0, 1.1, .6);
+  const st = grp(-1.75, 1.3, .7, .3); add(box(2.4, .36, 1.4, .16), '#0e8f8a', 0, .18, 0, st); const pl = new T.Group(); pl.position.set(0, .3, 0); pl.rotation.x = -.16; st.add(pl); add(box(2.5, 3.1, .34, .3), '#18b8ae', 0, 1.6, 0, pl); add(cyl(.95, .95, .12), '#ffffff', 0, 1.75, .2, pl, [Math.PI / 2, 0, 0]); arcs(pl, '#0e8f8a', -.42, 1.75, .32, .8); add(box(1.4, .2, .1, .08), '#ffffff', 0, .5, .2, pl);
+  const ph = new T.Group(); ph.position.set(1.55, 3.35, 2.0); ph.rotation.set(-.05, -.42, .2); s.add(ph); add(box(2.0, 3.9, .34, .32), '#221a3a', 0, 0, 0, ph); add(box(1.76, 3.64, .1, .24), '#efe6ff', 0, 0, .15, ph); add(box(.55, .15, .06, .07), '#221a3a', 0, 1.55, .21, ph);
+  [['#ffc93c', .62, .28], ['#ff6a4d', .22, .42], ['#18b8ae', -.2, .56]].forEach(([c, y, z]) => add(box(1.6, 1.15, .13, .15), c, 0, y, z, ph)); add(cyl(.24, .24, .07), '#ffffff', -.42, -.05, .64, ph, [Math.PI / 2, 0, 0]); add(box(.72, .13, .06, .05), '#ffffff', .28, .02, .64, ph); add(box(.5, .11, .06, .05), '#bff3ec', .17, -.2, .64, ph); add(box(1.35, .15, .06, .05), '#ffffff', 0, -.55, .64, ph);
+  const tk = grp(3.35, 5.75, 1.4, -.2, .8); add(cyl(.72, .72, .3), '#41d67c', 0, 0, 0, tk, [Math.PI / 2, 0, 0]); add(box(.18, .5, .16, .08), '#ffffff', -.2, -.08, .2, tk, [0, 0, .75]); add(box(.18, .86, .16, .08), '#ffffff', .14, .05, .2, tk, [0, 0, -.65]);
+  // the download arrow, in the bin
+  const b = grp(-3.45, 1.3, 2.0, 0, .62); add(cyl(.95, .72, 1.7), '#4a2590', 0, .85, 0, b); add(new T.TorusGeometry(.95, .12, 16, 60), '#6a3bc2', 0, 1.7, 0, b, [Math.PI / 2, 0, 0]); const ar = new T.Group(); ar.position.set(0, 2.15, 0); ar.rotation.z = .4; b.add(ar); add(box(.42, 1.1, .34, .12), '#ff6a4d', 0, .5, 0, ar); add(new T.ConeGeometry(.68, .85, 48), '#ff6a4d', 0, -.25, 0, ar, [Math.PI, 0, 0]);
+}
+if (n === 3) {
+  // a queue of five at the counter: one leaves with a gold point
+  add(box(10.2, 8, 3.9, .3), '#e2643f', 0, -4.0, .4); add(box(10.8, .5, 4.4, .24), '#fff0d6', 0, .1, .4); const tones = ['#c98a5b', '#8d5a3a', '#e2ab7f', '#a06a45', '#d59a6c'], shirt = ['#6b2ba6', '#d9cbb5', '#cdbfa9', '#d9cbb5', '#cdbfa9'], hair = ['#2a1a14', '#3a2a22', '#241812', '#5a3a26', '#1f1512'];
+  for (let i = 0; i < 5; i++) { const lead = i === 0, k = grp(-3.45 + i * 1.72, .35, lead ? 1.5 : .5 - (i % 2) * .15, .1, lead ? 1.14 : .98); add(new T.CapsuleGeometry(.66, 1.05, 16, 40), shirt[i], 0, 1.15, 0, k); add(ball(.56), tones[i], 0, 2.72, 0, k); const h = add(new T.SphereGeometry(.61, 48, 32, 0, 6.29, 0, 1.45), hair[i], 0, 2.8, -.06, k, [-.32, 0, 0]); if (i === 2 || i === 4) add(ball(.27), hair[i], 0, 3.45, -.12, k); for (const x of [-.19, .19]) add(ball(.062), '#1a1410', x, 2.72, .53, k); const sm = add(new T.TorusGeometry(.15, .034, 12, 24, Math.PI), '#1a1410', 0, lead ? 2.56 : 2.44, .52, k, [0, 0, lead ? Math.PI : 0]);
+    for (const x of [-1, 1]) add(new T.CapsuleGeometry(.17, .62, 10, 20), shirt[i], x * .72, 1.35, .22, k, [-.7, 0, x * .25]); add(new T.CapsuleGeometry(.26, .75, 12, 30), '#f2d6a0', 0, 1.25, .86, k, [0, 0, 1.35]); add(new T.CapsuleGeometry(.275, .28, 12, 30), M('#d8dde6', { metalness: .75, roughness: .32 }), .24, 1.3, .86, k, [0, 0, 1.35]); }
+  const c = grp(-3.35, 5.15, 1.6, .25); add(cyl(.72, .72, .26), M('#ffd02e', { roughness: .28, clearcoat: .8 }), 0, 0, 0, c, [Math.PI / 2, 0, 0]); add(new T.TorusGeometry(.6, .07, 16, 60), '#ffe98a', 0, 0, .13, c); add(box(.16, .62, .14, .06), '#ffffff', 0, 0, .18, c); add(box(.62, .16, .14, .06), '#ffffff', 0, 0, .18, c);
+}
+if (n === 4) {
+  add(box(9.6, 8, 3.6, .4), '#e9995f', 0, -3.1, .4); add(box(10, .4, 4, .2), '#fff0d6', 0, .95, .4);
+  const stand = (x, ry, c, d, seed) => { const k = grp(x, 1.15, .5, ry); add(box(2.9, .4, 1.5, .18), d, 0, .2, 0, k); const p = new T.Group(); p.position.y = .35; p.rotation.x = -.12; k.add(p); add(box(2.9, 3.7, .36, .34), c, 0, 1.9, 0, p); add(box(2.36, 2.36, .1, .16), '#ffffff', 0, 2.25, .18, p); const q = new T.Group(); q.position.set(0, 2.25, .24); p.add(q); qr(q, 1.95, seed, seed === 5 ? '#17336f' : '#5a2396', 0); return p; };
+  const a = stand(-1.95, .2, '#3f7fe0', '#17336f', 5); add(cyl(.27, .27, .1), '#ffffff', 0, .62, .2, a, [Math.PI / 2, 0, 0]);
+  const b = stand(1.95, -.2, '#8b45e0', '#4b1b86', 77); const h = new T.Shape(); h.moveTo(0, -.3); h.bezierCurveTo(-.55, .1, -.35, .5, 0, .22); h.bezierCurveTo(.35, .5, .55, .1, 0, -.3); add(new T.ExtrudeGeometry(h, { depth: .08, bevelSize: .04, bevelThickness: .04, bevelSegments: 5 }), '#ff7da2', 0, .6, .2, b);
+  const pr = grp(0, 6.05, .8, -.1, .8); const x2 = M('#ffc21a', { roughness: .35 }); add(box(.3, 1.3, .36, .14), x2, -.75, 0, 0, pr, [0, 0, .75]); add(box(.3, 1.3, .36, .14), x2, -.75, 0, 0, pr, [0, 0, -.75]); const two = new T.CatmullRomCurve3([[.15, .55], [.35, .9], [.8, .95], [1.05, .6], [.85, .15], [.2, -.6], [.6, -.62], [1.15, -.62]].map(p => new T.Vector3(p[0], p[1], 0))); add(new T.TubeGeometry(two, 90, .17, 20), x2, 0, 0, 0, pr); add(ball(.17), x2, .15, .55, 0, pr); add(ball(.17), x2, 1.15, -.62, 0, pr);
+  for (const [x, z, q] of [[-3.9, 2, 0], [3.95, 2, .5], [0, 2.1, .2]]) { add(cyl(.36, .36, .13), x2, x, 1.24, z); add(cyl(.36, .36, .13), x2, x + .06, 1.38, z); }
+}
+r.render(s, cam);
