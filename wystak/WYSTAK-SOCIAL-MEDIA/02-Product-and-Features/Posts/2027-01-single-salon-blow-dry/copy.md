@@ -4,7 +4,7 @@ Status: design draft, waiting for approval. Single image, 1080×1350. Objective:
 
 | Headline | Small line | Visual |
 |---|---|---|
-| The blow-dry won't survive Monday. Your salon's pass will. | It stays in Apple Wallet or Google Wallet. No app needed. | Three calendar pages of the same hair from behind: Sat, Sun, Mon. The pass is tucked in Monday's bun |
+| The blow-dry won't survive Monday. Your salon's pass will. | It stays in Apple Wallet or Google Wallet. No app needed. | A real messy bun on dusty blue, with a phone showing the salon's pass tucked into it |
 
 ## Caption
 
@@ -18,10 +18,10 @@ DM us "STACK" to see how it works.
 
 ## Alt text
 
-The same hairstyle from behind on three calendar pages: smooth on Saturday, flat on Sunday, a messy bun on Monday with a salon pass tucked in it. Headline: The blow-dry won't survive Monday. Your salon's pass will.
+A messy hair bun with a phone tucked into it. The phone shows a salon pass with 240 points. Headline: The blow-dry won't survive Monday. Your salon's pass will.
 
 ## Truth check
 
-The Saffron Room and 240 points are made up; the post says "Example salon". The real pass is on the phone; the card in the bun is a joke picture. Logo at the bottom because this is a product post.
+The Saffron Room and 240 points are made up; the post says "Example salon". The hair is a stock photo (Pexels 8092943); the phone was added. Logo at the bottom because this is a product post.
 
 Rebuild with `python3 build.py` in this folder.

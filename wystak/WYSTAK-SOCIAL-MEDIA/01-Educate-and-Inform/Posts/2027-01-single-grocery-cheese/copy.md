@@ -4,7 +4,7 @@ Status: design draft, waiting for approval. Single image, 1080×1350. Objective:
 
 | Headline | Small line | Visual |
 |---|---|---|
-| No app can give your customer 1 free slice of cheese. | Delivery apps are fast. Your store is worth the walk. | A giant cheese slice with a "taste me" flag, and a tiny delivery scooter below |
+| No app can give your customer 1 free slice of cheese. | Delivery apps are fast. Your store is worth the walk. | A real wedge of cheese on bottle green, with a shop price tag: "₹0 for your first slice" |
 
 ## Caption
 
@@ -18,10 +18,10 @@ What can people try at your store this week?
 
 ## Alt text
 
-A giant slice of cheese with a small flag that says taste me, above a tiny delivery scooter. Headline: No app can give your customer 1 free slice of cheese.
+A wedge of cheese on a dark green background with a price tag that says zero rupees for your first slice. Headline: No app can give your customer 1 free slice of cheese.
 
 ## Truth check
 
-No figures. No delivery company is named or shown. No logo (teaching post).
+₹0 is the joke on the tag, not a real offer. The cheese is a stock photo (Pexels 821365). No delivery company is named or shown. No logo (teaching post).
 
 Rebuild with `python3 build.py` in this folder.

@@ -187,3 +187,9 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 - The user compared five new looks (3D clay, matchbox art, giant type, phone screens, retro game) with the object style and chose to **keep the object style**. Don't propose a new look unless asked; put the effort into better ideas.
 - What made posts stronger: one object that carries the fact (a burrito that is 20% unwrapped, foam towers drawn to scale) and a character or object that returns on the last slide (the spider on the app poster ends up in the unused mug).
 - Type, objects and grounds used: Lilita One + Pacifico (yellow, blue); Bricolage Grotesque + Space Mono (lilac, violet); Alfa Slab One + Reenie Beanie (green, cream); Unbounded + Covered By Your Grace (mint, coral). Pick others next time.
+
+## Lessons from the salon and grocery single images (2027-01)
+
+- The user rejected drawn cartoon objects, chunky rounded letters and candy colours as "too cartoonish and childish". Keep the object style (one object carries the idea, one bold ground, few words), but make it grown up: a **real photographed object** cut out onto the ground, elegant serif type with one italic accent, and deep or muted colours (clay rose, dusty blue, bottle green).
+- Photos: `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg` downloads here; find ids with a web search on pexels.com (its search pages are blocked). Cut out with the `isnet-general-use.onnx` model from the rembg GitHub release. Write the photo id in `build.py` and `copy.md`.
+- Put the joke on the object in a small, realistic way: a pen note on a label, a ₹0 price tag.

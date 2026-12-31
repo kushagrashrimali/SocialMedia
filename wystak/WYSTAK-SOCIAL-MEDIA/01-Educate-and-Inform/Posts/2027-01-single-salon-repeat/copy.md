@@ -4,7 +4,7 @@ Status: design draft, waiting for approval. Single image, 1080×1350. Objective:
 
 | Headline | Small line | Visual |
 |---|---|---|
-| Lather. Rinse. Don't let your client forget the repeat. | Give every client a reason to come back. | Shampoo bottle; the label's step 3 is circled and changed to "Repeat visit!" |
+| Lather. Rinse. Don't let your client forget the repeat. | Give every client a reason to come back. | A real amber pump bottle on clay rose; on the label, step 3 is underlined in red pen and "visit" is added |
 
 ## Caption
 
@@ -18,10 +18,10 @@ What do you give clients for coming back?
 
 ## Alt text
 
-A shampoo bottle with foam. Its label lists Lather, Rinse and Repeat, with the word visit added by hand. Headline: Lather. Rinse. Don't let your client forget the repeat.
+A brown pump bottle on a warm clay background. Its label lists Lather, Rinse and Repeat, with the word visit added by hand. Headline: Lather. Rinse. Don't let your client forget the repeat.
 
 ## Truth check
 
-No figures or product claims. The bottle is made up. No logo (teaching post).
+No figures or product claims. The bottle is an unbranded stock photo (Pexels 8167117) with our own label. No logo (teaching post).
 
 Rebuild with `python3 build.py` in this folder.
