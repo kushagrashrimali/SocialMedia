@@ -176,3 +176,8 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 ## Apple Pay is live in India
 
 - Apple Pay is live in India. Never say or imply it is not, and never build a post on the idea that Apple Wallet does not work in India. The old playbook line saying so was wrong. Show Apple Wallet and Google Wallet with equal weight. Check any market fact with the user before it goes into a post.
+
+## Writing rule: easy language in every post
+
+- Use easy, everyday English in every post (slides, captions, scripts): short sentences, common words, one idea at a time. Say "34 out of 100 got the prize", not "the head-start group won".
+- If a post names a brand Indian owners may not know, say what it is and what it sells on the first slide.

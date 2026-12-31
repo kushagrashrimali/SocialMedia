@@ -4,21 +4,21 @@ Status: copy draft, waiting for approval. Carousel, 5 slides, 1080×1350. Object
 
 | # | Headline | Line under it | Visual |
 |---|---|---|---|
-| 1 | Don't start your customers at zero. | See what two free stamps did at one car wash. | A yellow car wash ticket with 8 empty circles, half covered in foam |
-| 2 | Same prize. Two different cards. | One card needed 8 stamps. The other needed 10, with 2 already filled. Both meant 8 paid washes. | Two wet tickets side by side on a car windscreen |
-| 3 | 34% finished. Only 19% did from zero. | The head start won, and those customers came back faster too. | Two foam columns on a car window, wiped to different heights |
-| 4 | Nobody likes leaving things half done. | A start of zero feels far away. A start of two feels like progress. | A half-washed car: one side shining, one side muddy |
-| 5 | Try it this week. | Reward at 100 points? Make it 120 and give 20 on day one. It costs you nothing extra. Save this for your next offer. | A bright, clean car leaving the wash with a tag reading "20 points to start" |
+| 1 | Don't start your customers at zero. | A car wash gave some customers 2 free stamps. See what happened. | A yellow car wash ticket with 8 empty circles, half covered in foam |
+| 2 | Same prize. Two different cards. | Card A: 8 empty stamps. Card B: 10 stamps, with 2 already filled. Both needed 8 paid washes. | Two wet tickets side by side on a car windscreen |
+| 3 | More people finished the card with free stamps. | With 2 free stamps, 34 out of 100 got the prize. With no free stamps, only 19 did. | Two foam columns on a car window, wiped to different heights |
+| 4 | People like to finish what they start. | Zero feels far away. Two stamps feels like you have already begun. | A half-washed car: one side shining, one side muddy |
+| 5 | Try it in your shop this week. | Is your reward at 100 points? Make it 120 and give 20 points free on the first visit. Save this post for later. | A bright, clean car leaving the wash with a tag reading "20 points to start" |
 
 ## Caption
 
 Don't start your customers at zero. Start them at two.
 
-In one well-known study, a car wash handed out 300 loyalty cards. Half needed 8 stamps. The other half needed 10, but 2 were already filled in. Both groups had to pay for 8 washes.
+In one well-known study, a car wash handed out 300 loyalty cards. Half the cards had 8 empty stamps. The other half had 10 stamps, with 2 already filled. Both groups had to pay for 8 washes.
 
-34% of the head-start group earned the free wash. From zero, only 19% did.
+With 2 free stamps, 34 out of 100 people got the free wash. With no free stamps, only 19 did.
 
-You can use this customer loyalty idea in any café, salon or shop. If your reward comes at 100 points, make it 120 and give 20 on the first visit. The customer still earns the same 100. It just feels closer.
+You can use this customer loyalty idea in any café, salon or shop. If your reward is at 100 points, make it 120 and give 20 points free on the first visit. The customer still has to earn 100 points. It just feels closer.
 
 Save this for the next time you plan an offer.
 

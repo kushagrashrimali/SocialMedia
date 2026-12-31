@@ -4,11 +4,11 @@ Status: copy draft, waiting for approval. Carousel, 5 slides, 1080×1350. Object
 
 | # | Headline | Line under it | Visual |
 |---|---|---|---|
-| 1 | Your counter already has a QR. Make it count twice. | One gets you paid. One gives them a reason to return. | A payment speaker on a shop counter beside a blank second stand |
-| 2 | "₹240 received." | From whom? | A huge speech bubble from the speaker; the owner's scribbled note reads "regular? new?" |
-| 3 | The money came in. The customer walked out. | A payment tells you how much. It doesn't tell you who comes back. | A shop door swinging shut, with a row of identical ₹240 slips on a spike |
-| 4 | Now add a second QR. | Customers scan or tap to join. Your pass sits in Apple Wallet or Google Wallet. No app. | The second stand is filled in: the Wystak stand next to the speaker, phone tapping |
-| 5 | "Welcome back." | See who returns and who stopped. DM us "STACK" to get started. | The same speech bubble as slide 2, now in violet, with the Wystak logo |
+| 1 | Your counter already has a QR. Make it count twice. | One QR to get paid. One QR to bring customers back. | A payment speaker on a shop counter beside a blank second stand |
+| 2 | "₹240 received." | But who paid? A regular or someone new? | A huge speech bubble from the speaker; the owner's scribbled note reads "regular? new?" |
+| 3 | You got the money. But will they come back? | The payment shows how much they paid. It doesn't show how often they visit. | A shop door swinging shut, with a row of identical ₹240 slips on a spike |
+| 4 | Now add a second QR. | Customers tap or scan to join. Your pass goes into Apple Wallet or Google Wallet. No app needed. | The second stand is filled in: the Wystak stand next to the speaker, phone tapping |
+| 5 | "Welcome back." | See who comes back and who stopped. DM us "STACK" to get started. | The same speech bubble as slide 2, now in violet, with the Wystak logo |
 
 ## Caption
 

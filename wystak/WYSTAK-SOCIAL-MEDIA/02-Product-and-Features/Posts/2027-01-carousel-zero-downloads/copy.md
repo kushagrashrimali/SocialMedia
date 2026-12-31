@@ -4,11 +4,11 @@ Status: copy draft, waiting for approval. Carousel, 5 slides, 1080×1350. Object
 
 | # | Headline | Line under it | Visual |
 |---|---|---|---|
-| 1 | Zero downloads. Your customer still joins at the counter. | Follow the bill to see how. | A long paper bill starts printing from a machine and runs off the right edge |
-| 2 | Tap the stand. Or scan the QR. | There is no app to find, install or update. | The bill continues past a counter stand, with a phone touching it. Printed line: "1 x new member" |
-| 3 | The pass lands in their wallet. | Apple Wallet or Google Wallet. Your café's name is on it. | The bill runs behind an iPhone and an Android phone of equal size, each showing a Bean Theory pass |
-| 4 | They pay. Their points show up. | The lock screen updates within seconds of a scan. | A lock screen resting on the bill: "Bean Theory: +18 points" |
-| 5 | You see who came back. | And who stopped. DM us "STACK" to see it at your counter. | The torn end of the bill lists "Came back" and "Gone quiet", with the Wystak logo at the foot |
+| 1 | Zero downloads. Your customer still joins at the counter. | Swipe to see how it works. | A long paper bill starts printing from a machine and runs off the right edge |
+| 2 | Tap the stand. Or scan the QR. | That's how a customer joins. No app needed. | The bill continues past a counter stand, with a phone touching it. Printed line: "1 x new member" |
+| 3 | Your pass goes into their phone. | It sits in Apple Wallet or Google Wallet, with your café's name on it. | The bill runs behind an iPhone and an Android phone of equal size, each showing a Bean Theory pass |
+| 4 | They pay. They get points. | You scan their pass, and the points show on their lock screen within seconds. | A lock screen resting on the bill: "Bean Theory: +18 points" |
+| 5 | You see who came back. | You also see who stopped coming. DM us "STACK" to try it at your counter. | The torn end of the bill lists "Came back" and "Gone quiet", with the Wystak logo at the foot |
 
 ## Caption
 
