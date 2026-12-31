@@ -155,6 +155,14 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 - Carousels: keep them to 4-5 slides.
 - Wystak also offers NFC: a customer taps the counter stand to become a member (as well as scanning the QR).
 
+## Lessons from the felt New Year story (stop-motion look, natural sound)
+
+- Project: `videos/wystak-newyear-story/` (20 s Instagram Story, rendered with Three.js in this container).
+- Felt look: a fibre texture mapped from three sides for colour and relief, plus thousands of tiny fibre triangles scattered on every mesh. Keep fibres off phone and tablet screens, or they cover the text.
+- Step everything at 12 fps, with tiny random wobbles, for a real stop-motion feel. It also halves the render.
+- One fixed set with the seasons changing outside the window makes a year read quickly. One object (the purple thread) carries the story.
+- Sound: the user asked for no background music here, only realistic sounds of the movements (steps, cups, rain, cat, phone buzz, fireworks). Ask which they want before scoring the next film.
+
 ## Writing rule: no gendered pronouns
 
 - In all copy and in replies, never use gendered pronouns (he, she, his, her, him). Refer to people by role ("the client", "the shopper", "the owner") or in the plural ("customers", "they"). Applies to slide text, captions, alt text, scripts and chat.
