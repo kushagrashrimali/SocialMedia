@@ -27,17 +27,17 @@ def knock(t,db,r=.8,pan=0.,k=0):add(pk(filt(seg(rate(ch[k],r),0,.28,.001,.12),11
 pop=rd('m2357')
 def ding(t,db,pan=0.):add(pk(filt(seg(bell,.5,1.6,.003,1.3),250,5200),db),t,pan)
 def boom(t,at,db,hi,pan=0.,d=1.1):add(pk(filt(seg(fw,at-.03,d,.01,.85),45,hi),db),t-.03,pan)
-ding(.12,-15,-.35)                                   # January: the shop bell
+ding(.12,-19,-.35)                                   # January: the shop bell
 knock(1.66,-19,1.1,.2,1);add(pk(filt(pop[:int(.35*SR)],200,4500),-17),1.83,.25)   # the tap, first points
-clink(4.42,9.16,-14,-.2,.4)                          # March: the cup goes down
+clink(4.42,9.16,-18,-.2,.4)                          # March: the cup goes down
 r=filt(seg(rain,20,2.6,.5,.9),200,2600);add(rms(r,-41),5.05)                       # July: faint rain, a few drops
 for a,t,p in((48.7,5.45,-.3),(8.22,6.2,.2),(68.52,7.0,-.2)):add(pk(filt(seg(rain,a-.01,.16,.002,.12),250,3200),-25),t,p)
 knock(8.66,-18,1.1,.15,1);add(pk(filt(rate(pop[:int(.35*SR)],1.12),200,4500),-19),8.85,-.1)   # August: coffee sent
-ding(10.0,-15,-.35)                                  # October: the bell again
-add(pk(filt(pop[:int(.55*SR)],180,6000),-12),12.93)  # midnight: the phone alert
-boom(12.55,90.0,-19,700,-.4);boom(15.02,.78,-14,1500,-.35,1.3);boom(15.95,77.54,-17,1300,.35,1.2);boom(16.75,10.68,-20,1100,-.1,1.2)  # fireworks, far away
+ding(10.0,-19,-.35)                                  # October: the bell again
+add(pk(filt(pop[:int(.55*SR)],180,4500),-17),12.93)  # midnight: the phone alert
+boom(12.55,90.0,-19,700,-.4);boom(15.02,.78,-18,1500,-.35,1.3);boom(15.95,77.54,-17,1300,.35,1.2);boom(16.75,10.68,-20,1100,-.1,1.2)  # fireworks, far away
 knock(17.86,-15,.6,0,0)                              # the sign lands
 clink(18.7,6.32,-17,-.1,.8,1.0,700)                  # cheers
 bus=filt(bus,45,0);bus[-int(.35*SR):]*=np.linspace(1,0,int(.35*SR))[:,None]
-bus*=10**(-3/20)/np.abs(bus).max()
+bus*=10**(-10/20)/np.abs(bus).max()   # soft on purpose: peaks at -10 dB
 w=wave.open('final.wav','wb');w.setnchannels(2);w.setsampwidth(2);w.setframerate(SR);w.writeframes((bus*32767).astype('<i2').tobytes())

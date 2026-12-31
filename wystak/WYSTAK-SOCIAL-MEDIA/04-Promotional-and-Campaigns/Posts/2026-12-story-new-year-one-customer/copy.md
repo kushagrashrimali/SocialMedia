@@ -1,6 +1,6 @@
 # New Year story: "One customer. One year."
 
-- Category: 4 Promotional & Campaigns. Format: Instagram Story, 1080x1920, 20 s, sound on (a few natural sounds, no music). File: `wystak-new-year-story-v2.mp4`.
+- Category: 4 Promotional & Campaigns. Format: Instagram Story, 1080x1920, 20 s, sound on (a few natural sounds, no music). File: `wystak-new-year-story-v3.mp4`.
 - Post on: 31 December 2026, evening. Audience: café owners.
 
 ## Text on screen
