@@ -35,6 +35,6 @@ An old "Download our app" poster covered in cobwebs, with a spider, next to a br
 
 - Tap or scan to join, no app, both wallets, points within seconds of a scan, who came back and who stopped: all allowed claims.
 - "10 seconds" from the first idea was removed. The project context calls it a target and says to write "within seconds".
-- Bean Theory is fictional and +18 points is a sample. The slide needs a small "Example" label.
+- Bean Theory is fictional and +18 points is a sample. Slides 2 to 5 carry a small "Example café" label.
 
 Finals: `slides/` (5 PNGs, 1080×1350). Rebuild with `python3 build.py` in this folder.
