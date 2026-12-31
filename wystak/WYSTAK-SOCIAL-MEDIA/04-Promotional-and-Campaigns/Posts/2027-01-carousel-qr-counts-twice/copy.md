@@ -1,14 +1,14 @@
 # Make the QR count twice
 
-Status: copy draft, waiting for approval. Carousel, 5 slides, 1080×1350. Objective: merchant enquiries (DM "STACK"). Cover hook score: 80.8/100.
+Status: final, ready to post. Carousel, 5 slides, 1080×1350. Objective: merchant enquiries (DM "STACK"). Cover hook score: 80.8/100.
 
 | # | Headline | Line under it | Visual |
 |---|---|---|---|
-| 1 | Your counter already has a QR. Make it count twice. | One QR to get paid. One QR to bring customers back. | A payment speaker on a shop counter beside a blank second stand |
-| 2 | "₹240 received." | But who paid? A regular or someone new? | A huge speech bubble from the speaker; the owner's scribbled note reads "regular? new?" |
-| 3 | You got the money. But will they come back? | The payment shows how much they paid. It doesn't show how often they visit. | A shop door swinging shut, with a row of identical ₹240 slips on a spike |
-| 4 | Now add a second QR. | Customers tap or scan to join. Your pass goes into Apple Wallet or Google Wallet. No app needed. | The second stand is filled in: the Wystak stand next to the speaker, phone tapping |
-| 5 | "Welcome back." | See who comes back and who stopped. DM us "STACK" to get started. | The same speech bubble as slide 2, now in violet, with the Wystak logo |
+| 1 | Your counter already has a QR. Make it count twice. | One QR to get paid. One QR to bring customers back. | A payment QR next to an empty stand with a question mark |
+| 2 | "₹240 received." | But who paid? A regular or someone new? | A payment speaker says "₹240 received." |
+| 3 | You got the money. But will they come back? | The payment shows how much they paid. It doesn't show how often they visit. | A shop door sign: "Come again" with a question mark drawn on |
+| 4 | Now add a second QR. | Customers tap or scan to join. Your pass goes into Apple Wallet or Google Wallet. No app needed. | The empty stand is now a violet "Tap or scan" stand |
+| 5 | "Welcome back." | See who comes back and who stopped. DM us "STACK" to get started. | The speech bubble is back, in violet, with the Wystak logo on the stand |
 
 ## Caption
 
@@ -33,3 +33,5 @@ A payment speaker on a shop counter next to a blank stand. Headline: Your counte
 - Allowed claims only. Wystak is a second stand beside the payment QR; the copy never says it reads UPI payments.
 - ₹240 is a sample amount. The speaker is a generic device with no payment brand on it.
 - "Welcome back." is the closing line of the story, not a claim that the speaker says it.
+
+Finals: `slides/` (5 PNGs, 1080×1350). Rebuild with `python3 build.py` in this folder.

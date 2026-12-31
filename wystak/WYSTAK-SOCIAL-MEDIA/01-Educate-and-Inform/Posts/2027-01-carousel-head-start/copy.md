@@ -1,14 +1,14 @@
 # Give customers a head start
 
-Status: copy draft, waiting for approval. Carousel, 5 slides, 1080×1350. Objective: teach (saves and shares). Cover hook score: 81.4/100.
+Status: final, ready to post. Carousel, 5 slides, 1080×1350. Objective: teach (saves and shares). Cover hook score: 81.4/100.
 
 | # | Headline | Line under it | Visual |
 |---|---|---|---|
-| 1 | Don't start your customers at zero. | A car wash gave some customers 2 free stamps. See what happened. | A yellow car wash ticket with 8 empty circles, half covered in foam |
-| 2 | Same prize. Two different cards. | Card A: 8 empty stamps. Card B: 10 stamps, with 2 already filled. Both needed 8 paid washes. | Two wet tickets side by side on a car windscreen |
-| 3 | More people finished the card with free stamps. | With 2 free stamps, 34 out of 100 got the prize. With no free stamps, only 19 did. | Two foam columns on a car window, wiped to different heights |
-| 4 | People like to finish what they start. | Zero feels far away. Two stamps feels like you have already begun. | A half-washed car: one side shining, one side muddy |
-| 5 | Try it in your shop this week. | Is your reward at 100 points? Make it 120 and give 20 points free on the first visit. Save this post for later. | A bright, clean car leaving the wash with a tag reading "20 points to start" |
+| 1 | Don't start your customers at zero. | A car wash gave some customers 2 free stamps. See what happened. | Car wash card with 8 empty circles, sinking into foam |
+| 2 | Same prize. Two different cards. | Card A: 8 empty stamps. Card B: 10 stamps, with 2 already filled. Both needed 8 paid washes. | Two cards side by side: 8 empty, and 10 with 2 filled |
+| 3 | More people finished the card with free stamps. | With 2 free stamps, 34 out of 100 got the prize. With no free stamps, only 19 did. | Two foam towers, 34 and 19, drawn to scale |
+| 4 | People like to finish what they start. | Zero feels far away. Two stamps feels like you have already begun. | A car washed on one side only, still muddy on the other |
+| 5 | Try it in your shop this week. | Is your reward at 100 points? Make it 120 and give 20 points free on the first visit. Save this post for later. | A car air freshener on a mirror, with the tip written on it |
 
 ## Caption
 
@@ -33,3 +33,5 @@ A yellow car wash ticket with eight empty stamp circles, partly covered in foam.
 - Car wash study: Nunes & Drèze, Journal of Consumer Research, 2006. 300 cards; 34% vs 19%; the head-start group came back faster. Marked Verified in the playbook. Rechecked 31 Dec 2026: the study and design are confirmed by several sources, but the paper itself could not be opened from here, so the two percentages were seen again only in secondary write-ups.
 - It is one study at one US car wash, so the caption says "one well-known study".
 - The 100 / 120 / 20 points are an example, not a Wystak feature claim. Wystak is not mentioned.
+
+Finals: `slides/` (5 PNGs, 1080×1350). Rebuild with `python3 build.py` in this folder.

@@ -181,3 +181,9 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 
 - Use easy, everyday English in every post (slides, captions, scripts): short sentences, common words, one idea at a time. Say "34 out of 100 got the prize", not "the head-start group won".
 - If a post names a brand Indian owners may not know, say what it is and what it sells on the first slide.
+
+## Lessons from the January 2027 carousels (style chosen by the user)
+
+- The user compared five new looks (3D clay, matchbox art, giant type, phone screens, retro game) with the object style and chose to **keep the object style**. Don't propose a new look unless asked; put the effort into better ideas.
+- What made posts stronger: one object that carries the fact (a burrito that is 20% unwrapped, foam towers drawn to scale) and a character or object that returns on the last slide (the spider on the app poster ends up in the unused mug).
+- Type, objects and grounds used: Lilita One + Pacifico (yellow, blue); Bricolage Grotesque + Space Mono (lilac, violet); Alfa Slab One + Reenie Beanie (green, cream); Unbounded + Covered By Your Grace (mint, coral). Pick others next time.
