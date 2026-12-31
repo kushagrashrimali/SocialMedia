@@ -12,7 +12,7 @@ Status: copy draft, waiting for approval. Carousel, 5 slides, 1080×1350. Object
 
 ## Caption
 
-Your counter already has a QR. It takes the payment. Make it count twice with a second one that gives customers a reason to come back.
+Your counter already has a QR. It gets you paid. Now add one that gives customers a reason to come back.
 
 "₹240 received" tells you the money came in. It doesn't tell you if that was a regular or someone new.
 
