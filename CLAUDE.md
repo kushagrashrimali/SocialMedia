@@ -161,7 +161,7 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 - Felt look: a fibre texture mapped from three sides for colour and relief, plus thousands of tiny fibre triangles scattered on every mesh. Keep fibres off phone and tablet screens, or they cover the text.
 - Step everything at 12 fps, with tiny random wobbles, for a real stop-motion feel. It also halves the render.
 - One fixed set with the seasons changing outside the window makes a year read quickly. One object (the purple thread) carries the story.
-- Sound: the user asked for no background music here, only realistic sounds. The first mix, with a sound on every movement plus rain, room and crowd beds, was rejected as noise. The direction asked for is subtle: about ten key sounds (bell, tap, cup, alert, a few far fireworks, the sign) with real silence between them, no beds, and a soft level (peaks near -10 dB, not mastered to -14 LUFS; louder mixes "felt very loud"). Ask about music before scoring the next film.
+- Sound: the user asked for no background music here, only realistic sounds. The first mix, with a sound on every movement plus rain, room and crowd beds, was rejected as noise. The direction asked for is subtle: about ten key sounds (bell, tap, cup, alert, a few far fireworks, the sign) with real silence between them, no beds, and a soft level (peaks near -10 dB, not mastered to -14 LUFS; louder mixes "felt very loud"). The user then asked for fuller fireworks and a light jingle over the ending only. Ask about music before scoring the next film.
 
 ## Writing rule: no gendered pronouns
 
