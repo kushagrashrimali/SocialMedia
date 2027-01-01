@@ -1,6 +1,6 @@
 # The cheese slice (premium grocery)
 
-Status: design draft, waiting for approval. Single image, 1080×1350. Objective: teach (shares and comments). Hook score: 87.0/100.
+Status: not used. The user liked the design but not the content. Single image, 1080×1350. Objective: teach (shares and comments). Hook score: 87.0/100.
 
 | Headline | Small line | Visual |
 |---|---|---|

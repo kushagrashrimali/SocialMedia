@@ -1,6 +1,6 @@
 # The blow-dry (salon)
 
-Status: design draft, waiting for approval. Single image, 1080×1350. Objective: explain the product (enquiries). Hook score: 84.4/100.
+Status: not used. The user liked the design but not the content. Single image, 1080×1350. Objective: explain the product (enquiries). Hook score: 84.4/100.
 
 | Headline | Small line | Visual |
 |---|---|---|
