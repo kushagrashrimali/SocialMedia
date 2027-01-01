@@ -65,10 +65,10 @@ Rules: name brands in text only, never their logos; give the year and say "the c
 - Source: [Chipotle newsroom, Apr 2026](https://newsroom.chipotle.com/2026-04-13-CHIPOTLE-RELAUNCHES-REWARDS-WITH-REWARDS-ON-REPEAT,-DELIVERING-MORE-VALUE-WITHOUT-TRADE-OFFS), [Marketing Dive](https://www.marketingdive.com/news/how-chipotles-rewards-relaunch-extends-reach-of-its-marketing-flywheel/821300/), [CX Dive](https://www.customerexperiencedive.com/news/chipotle-customers-loyalty-program-comparable-sales-slide/754115/)
 
 ### 2.3 Domino's (US) Piece of the Pie Rewards ✅ Verified
-- **Mechanics:** points per order of $10 or more, the same whatever the bill size, so it rewards frequency, not spend.
+- **Mechanics:** 10 points per order of $5 or more (it was $10 before September 2023), once a day, the same whatever the bill size, so it rewards frequency, not spend.
 - **Results:** the company credited it with sales growth through more frequent orders. It reached 37.3 million active users by the end of 2025.
 - **Lesson for a kirana or café:** reward the visit, not the bill.
-- Source: [Domino's IR](https://ir.dominos.com/node/16776), [QSR Magazine](https://www.qsrmagazine.com/news/how-domino-s-loyalty-program-paying)
+- Source: [Domino's, Sept 2023](https://media.dominos.com/stories/dominos-rewards-story), [Domino's IR](https://ir.dominos.com/node/16776), [QSR Magazine](https://www.qsrmagazine.com/news/how-domino-s-loyalty-program-paying)
 
 ### 2.4 Sephora Beauty Insider ⚠️ Use with care
 - **What we know:** three tiers (Insider, VIB, Rouge); about 40 million members in the US and Canada (Modern Retail, Sept 2024); rewards are experiences and samples, not just discounts.
