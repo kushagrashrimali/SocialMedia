@@ -1,6 +1,6 @@
 # After wedding season (salon)
 
-Status: design draft, waiting for approval. Single image, 1080×1350. Objective: merchant enquiries (DM "STACK"). Hook score: 87.0/100.
+Status: final, approved 1 January 2027. Single image, 1080×1350. Objective: merchant enquiries (DM "STACK"). Hook score: 87.0/100.
 
 | Headline | Small line | Visual |
 |---|---|---|

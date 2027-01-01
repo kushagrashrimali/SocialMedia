@@ -1,6 +1,6 @@
 # Bag not packed yet (premium grocery)
 
-Status: design draft, waiting for approval. Single image, 1080×1350. Objective: explain the product (enquiries). Hook score: 100/100.
+Status: final, approved 1 January 2027. Single image, 1080×1350. Objective: explain the product (enquiries). Hook score: 100/100.
 
 | Headline | Small line | Visual |
 |---|---|---|
