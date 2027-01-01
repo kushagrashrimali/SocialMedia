@@ -119,6 +119,25 @@ Rules: name brands in text only, never their logos; give the year and say "the c
 
 ---
 
+## 3b. News watch (checked 1 January 2027, through search results only; open the source before posting)
+
+### Quick commerce and kirana stores ⚠️ Use with care
+- **What happened:** on 9 December 2026 the Federation of Retailers Association of India (FRAI) warned that quick commerce is hurting neighbourhood stores.
+- **Don't present as new or proven:** the "2 lakh stores shut" figure comes from an earlier count (AICPDF and Datum Intelligence, 2024). The "20-30% lower footfall" figure has no published method. The 2030-31 figures are projections.
+- **Safe wording:** "the retailers' body FRAI warned that quick commerce is hurting neighbourhood stores." No numbers.
+- Source: [The Week wire, 9 Dec 2026](https://www.theweek.in/wire-updates/business/2026/12/09/frai-warns-of-15-20-lakh-kirana-store-displacement-seeks-govt-intervention-against-quick-commerce.html), [PSU Connect](https://www.psuconnect.in/news/frai-report-warns-2-lakh-kirana-stores-have-closed-in-metro-and-tier-1-cities/69191)
+
+### Apple Pay in India ⚠️ Use with care (check with the user before a post)
+- **Launch:** 30 September 2026. At launch it worked with Axis Bank credit cards (Apple's banks page also lists HSBC). UPI is not part of it.
+- **Wording:** it is a payments feature. Never suggest Wystak takes payments. Keep Google Wallet equal.
+- Source: [Apple India newsroom](https://www.apple.com/in/newsroom/2026/09/apple-pay-launches-in-india/)
+
+### App fatigue ⚠️ Use with care
+- A Clutch survey (April 2026) reports that 80% of smartphone users have downloaded an app because they were required to. Sample and country not checked.
+- Source: [Business Wire](https://www.businesswire.com/news/home/20260421358096/en/Clutch-Report-80-of-Users-are-Forced-to-Download-Apps)
+
+---
+
 ## 4. What the platforms reward
 
 ### Instagram
