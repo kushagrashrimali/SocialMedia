@@ -117,19 +117,17 @@ Real product photography in pass strips, not stock cups. Paper, grain, real shad
 
 ```
 wystak/
-  brand/                  logo files (never redraw)
-  instagram/
-    carousels/<name>/     build.py, assets/, slides/ (final PNGs), copy.md
-    carousels/_common/    shared render helpers (common.py)
-    single-posts/<name>/  single-image posts
-    reels/finals/         delivered reel MP4s
-    reels/scripts/        reel voiceover scripts
-  linkedin/<name>/        post.md plus the final image, PDF or MP4
-  x/<name>/               X posts (none yet)
-videos/<name>/            reel and film projects (HyperFrames)
-inbox/<date-topic>/       user's reference videos, audio, screenshots (git-ignored)
+  brand/                     logo files (never redraw)
+  WYSTAK-SOCIAL-MEDIA/       all social media posts
+    01-Educate-and-Inform/ … 05-Festival-Greetings/   README.md + Posts/<YYYY-MM>-<format>-<topic>/
+    00-Old-Posts/            everything made before the category system (instagram/, linkedin/, x/): reference only
+    _common/                 shared slide renderer (common.py)
+    CONTENT-GUIDELINES.md    categories, formats, mandatory workflow, hooks and retention test
+    MARKETING-PLAYBOOK.md    sourced case studies, loyalty psychology, India facts, platform notes, hook bank
+videos/<name>/               reel and film projects (HyperFrames)
+inbox/<date-topic>/          user's reference videos, audio, screenshots (git-ignored)
 ```
-Folder name = the topic. Finals go in git; drafts and raw media do not. Commit and push without asking, but only what is worth keeping (reusable scripts, templates, lessons, finals).
+**Every new post:** ask the category (Educate, Product, Case Studies, Promotional, Festival) and the format (Reel, Carousel, Story, Single image) first, offer at least three creative directions, and save the finals in that category's `Posts/` folder. Finals go in git; drafts and raw media do not. Commit and push without asking, but only what is worth keeping (reusable scripts, templates, lessons, finals).
 
 ---
 
@@ -141,7 +139,7 @@ Folder name = the topic. Finals go in git; drafts and raw media do not. Commit a
 3. **Draft sheet, then stop.** Render all slides and send one contact sheet of every slide side by side. Revise until approved.
 4. **Final after "go".** Export final 1080x1350 PNGs (1080x1080 if square), save `copy.md` (copy, caption, alt text, truth check), commit, send the files.
 
-Build: HTML slides rendered by headless Chromium through `_common/common.py`. For a new carousel copy `carousels/salon/` to `carousels/<name>/`, rename its type and objects (never reuse a design), edit `build.py`. Rebuild with `python3 wystak/instagram/carousels/<name>/build.py` (set `CHROME=/path/to/chrome` if needed).
+Build: HTML slides rendered by headless Chromium through `_common/common.py`. For a new post copy `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/salon/` into the category's `Posts/<YYYY-MM>-<format>-<topic>/`, point its `sys.path` at `HERE.parents[2] / "_common"`, rename its type and objects (never reuse a design), edit `build.py`. Rebuild with `python3 <post folder>/build.py` (set `CHROME=/path/to/chrome` if needed).
 
 Every `copy.md` ends with a **Truth check**: which claims are used, which names and numbers are fictional or illustrative.
 
@@ -150,7 +148,7 @@ Formats: text only; text plus one image (1200x1200 or 1080x1350); document carou
 1. **Brief:** goal (launch, insight or opinion, product explainer, milestone, hiring, event), format or "you pick", references, real facts.
 2. **Post text, then stop:** 2 or 3 hook options (scored with hookscore.py), full post text, hashtags, first comment; image or slide plan for visual posts.
 3. **Visual draft, then stop** (skip for text-only): render in the Wystak look, send a preview.
-4. **Final after "go":** export PNG / PDF / MP4. Save `post.md` with post text, hashtags, first comment, alt text and a short **reshare line for each founder** (Kushagra, Abhishek, Harsh, Parv, each in their own voice). Folder `wystak/linkedin/<name>/`.
+4. **Final after "go":** export PNG / PDF / MP4. Save `post.md` with post text, hashtags, first comment, alt text and a short **reshare line for each founder** (Kushagra, Abhishek, Harsh, Parv, each in their own voice). Folder `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/linkedin/<name>/`.
 
 LinkedIn post shape that worked: one-line hook, one or two sentences of context, "Wystak puts a loyalty pass in the customer's Apple Wallet or Google Wallet:" then four bullets (No app to install / Customers tap or scan at the counter to join / Points update on the lock screen within seconds of every visit / The owner sees who keeps coming back, and who stopped), then an audience line ("If you run one, or build tools for them (POS, billing, payments), we would like to talk. Link in the comments.") and hashtags.
 
@@ -184,7 +182,7 @@ Folder `wystak/x/<name>/` with `post.md`. None made yet. Follow the LinkedIn ton
 - **Engine:** HyperFrames (`/hyperframes` skill). GSAP for timelines and type motion; Three.js for 3D product shots. Vendor GSAP and fonts locally from npm if the network blocks CDNs.
 
 ### Reel projects and finals so far
-`videos/wystak-launch-reel`, `wystak-launch-intro`, `wystak-hype-reel`, `wystak-iphone-reel`, `loyalty-evolution-reel`. Finals in `wystak/instagram/reels/finals/`: `wystak-launch-reel.mp4`, `loyalty-evolution-reel.mp4`, `launch-intro/`.
+`videos/wystak-launch-reel`, `wystak-launch-intro`, `wystak-hype-reel`, `wystak-iphone-reel`, `loyalty-evolution-reel`. Finals in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/reels/finals/`: `wystak-launch-reel.mp4`, `loyalty-evolution-reel.mp4`, `launch-intro/`.
 
 ---
 
@@ -204,7 +202,7 @@ Keep this thinking for every post:
 
 ---
 
-## 9. Everything posted so far (examples; never copy a story)
+## 9. Everything posted so far (examples; never copy a story; all in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/`)
 
 ### Instagram carousels
 

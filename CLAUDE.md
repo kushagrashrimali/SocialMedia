@@ -7,18 +7,26 @@ This repo holds WYSTAK's marketing reels: scripts and brand files in `wystak/`, 
 ```
 wystak/
   brand/                  logo files (never redraw)
-  instagram/
-    carousels/<name>/     one folder per carousel: build.py, assets/, slides/ (final PNGs), copy.md (slide copy, caption, alt text)
-    carousels/_common/    shared render helpers
-    single-posts/<name>/  single-image posts
-    reels/finals/         delivered reel MP4s
-    reels/scripts/        reel voiceover scripts
-  linkedin/<name>/        LinkedIn posts (post.md plus the final image, PDF or MP4)
-  x/<name>/               X (Twitter) posts
+  WYSTAK-SOCIAL-MEDIA/    all NEW posts, by category (see below)
+    01-Educate-and-Inform/ … 05-Festival-Greetings/   README.md + Posts/<YYYY-MM>-<format>-<topic>/
+    CONTENT-GUIDELINES.md master rules: categories, formats, workflow, hooks, retention test
+    _common/              shared slide renderer (common.py) for every post's build.py
+    00-Old-Posts/         everything made before the category system (instagram/, linkedin/, x/), kept as reference
 videos/<name>/            reel and film projects (HyperFrames)
 ```
 
-Each post folder's name says the topic (`launch`, `grocery`, `salon`). Finals go in git; drafts do not.
+Each post folder's name says the date, format and topic (`2027-01-carousel-why-regulars-stop`). Finals go in git; drafts do not.
+
+## Content system (applies to every new post)
+
+Read `wystak/WYSTAK-SOCIAL-MEDIA/CONTENT-GUIDELINES.md`, the category's `README.md` and `wystak/WYSTAK-SOCIAL-MEDIA/MARKETING-PLAYBOOK.md` (sourced case studies, loyalty psychology, India facts, platform notes, hook bank) before any new post. Only facts marked Verified there go into posts, with the source in the truth check; add new research to the playbook. For every new post request, before designing anything:
+
+1. Ask in one short question which **category** (1 Educate & Inform, 2 Product & Features, 3 Case Studies & Success Stories, 4 Promotional & Campaigns, 5 Festival Greetings) and which **format** (Reel, Carousel, Story, Single image). Ask every time, even if the last post was the same.
+2. Ask only for what is still missing (topic, objective, offer, assets, real facts).
+3. Present at least three genuinely different creative directions with hooks (scored with `ig-reel/hookscore.py`) and let the user pick.
+4. Then follow the reel, post or LinkedIn process below, run the retention test from the guidelines before the final, and save finals in `<category>/Posts/<YYYY-MM>-<format>-<topic>/` (never overwrite; add `-v2`). Reel projects still live in `videos/<name>/`.
+
+Posts made before this system live in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/` (instagram carousels, reel finals and scripts, LinkedIn posts). They are reference only: never add new posts there. The guidelines list which category each one belongs to.
 
 ## Reel process (follow for every new reel)
 
@@ -35,7 +43,7 @@ Each post folder's name says the topic (`launch`, `grocery`, `salon`). Finals go
 3. **Draft sheet, then stop.** Render all slides and send one contact sheet showing every slide side by side. The user marks what to change; revise until they're happy.
 4. **Final after "go".** Export the final 1080×1350 PNGs (1080×1080 if a square post is asked for), save the copy file with the caption and alt text, commit, and send the files.
 
-Posts reuse the system in `wystak/instagram/carousels/` (HTML slides rendered by headless Chromium through `_common/common.py`; `launch/`, `grocery/` and `salon/` are the current object-style posts, and `launch-v1/` is the older phone-mockup launch carousel). See the object-style lessons below for the design direction.
+Posts reuse the slide system (HTML rendered by headless Chromium through `wystak/WYSTAK-SOCIAL-MEDIA/_common/common.py`); the examples are in `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/` ( `launch/`, `grocery/` and `salon/` are the current object-style posts, and `launch-v1/` is the older phone-mockup launch carousel). See the object-style lessons below for the design direction.
 
 Commit and push without asking, but only what is worth keeping: reusable scripts, templates and the lessons below. Do not commit every reel render, draft, voice take or intermediate media; send those to the user as files instead.
 
@@ -45,12 +53,12 @@ The LinkedIn audience is wider than Instagram's: merchants first, plus investors
 
 1. **Brief.** The user sends the goal (launch, insight or opinion, product explainer, milestone, hiring, event), the format or "you pick", references (screenshots or a PDF of LinkedIn posts or pages they like) and any real facts they're happy to share.
 2. **Post text, then stop.** Send 2 or 3 hook options (scored with `ig-reel/hookscore.py`), the full post text, the hashtags and a first comment. For visual posts, also send the slide or image plan. The user edits or approves.
-3. **Visual draft, then stop.** For image, document or video posts, render drafts in the Wystak look (reuse `wystak/instagram/carousels/_common/common.py` and a carousel's `build.py`, and adapt the sizes) and send a preview sheet. Revise until the user is happy. Text-only posts skip this step.
-4. **Final after "go".** Export the final file (PNG for an image, a PDF combining all pages for a document carousel, MP4 for video). Save `post.md` with the post text, hashtags, first comment, alt text and a short reshare line for each founder. Everything goes in `wystak/linkedin/<name>/`; commit and push.
+3. **Visual draft, then stop.** For image, document or video posts, render drafts in the Wystak look (reuse `wystak/WYSTAK-SOCIAL-MEDIA/_common/common.py` and a carousel's `build.py`, and adapt the sizes) and send a preview sheet. Revise until the user is happy. Text-only posts skip this step.
+4. **Final after "go".** Export the final file (PNG for an image, a PDF combining all pages for a document carousel, MP4 for video). Save `post.md` with the post text, hashtags, first comment, alt text and a short reshare line for each founder. Everything goes in the category's `Posts/<YYYY-MM>-<format>-<topic>/` folder (a `linkedin/` subfolder when the post also has an Instagram version); commit and push.
 
 ## Inputs from the user
 
-The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs and photos into `inbox/<date-topic>/` (git-ignored) and points to them with `@inbox/...`. Watch videos by extracting frames and audio with ffmpeg. Put finished outputs in the `wystak/` folders below and `videos/<name>/` (reel projects), and tell the user each file's path. For a new carousel, copy `wystak/instagram/carousels/salon/` to `wystak/instagram/carousels/<name>/`, rename its type and objects (never reuse a post's design), and edit its `build.py`. User-facing steps are in `SETUP.md`, Part B.
+The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs and photos into `inbox/<date-topic>/` (git-ignored) and points to them with `@inbox/...`. Watch videos by extracting frames and audio with ffmpeg. Put finished outputs in the category's `Posts/` folder and `videos/<name>/` (reel projects), and tell the user each file's path. For a new carousel, copy `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/salon/` to `wystak/WYSTAK-SOCIAL-MEDIA/<category>/Posts/<YYYY-MM>-carousel-<topic>/`, point its `sys.path` line at `wystak/WYSTAK-SOCIAL-MEDIA/_common` (from a post folder that is `HERE.parents[2] / "_common"`), rename its type and objects (never reuse a post's design), and edit its `build.py`. User-facing steps are in `SETUP.md`, Part B.
 
 ## Brand and content rules
 
@@ -137,7 +145,7 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 
 ## Lessons from the object-style launch post (Instagram design direction)
 
-- Project: `wystak/instagram/carousels/launch/` (`build.py`). The user's references were agency posts from Pinterest. This is the design thinking to keep for every Instagram post:
+- Project: `wystak/WYSTAK-SOCIAL-MEDIA/00-Old-Posts/instagram/carousels/launch/` (`build.py`). The user's references were agency posts from Pinterest. This is the design thinking to keep for every Instagram post:
   - one real-world object carries each slide's idea (a delete dialog, a newspaper, a counter stand, an order pad, an envelope), drawn in code;
   - huge condensed capitals with one handwritten accent word, plus a small sans for the line under it;
   - one bold ground per slide, warm paper in between, with grain, real shadows, halftone cut-outs, highlighter tape and hand-drawn arrows or circles;
@@ -146,6 +154,14 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 - The launch post has no logo badge on the slides (the brand appears in the reveal and the end card). Ask before adding one.
 - Carousels: keep them to 4-5 slides.
 - Wystak also offers NFC: a customer taps the counter stand to become a member (as well as scanning the QR).
+
+## Lessons from the felt New Year story (stop-motion look, natural sound)
+
+- Project: `videos/wystak-newyear-story/` (20 s Instagram Story, rendered with Three.js in this container).
+- Felt look: a fibre texture mapped from three sides for colour and relief, plus thousands of tiny fibre triangles scattered on every mesh. Keep fibres off phone and tablet screens, or they cover the text.
+- Step everything at 12 fps, with tiny random wobbles, for a real stop-motion feel. It also halves the render.
+- One fixed set with the seasons changing outside the window makes a year read quickly. One object (the purple thread) carries the story.
+- Sound: the user asked for no background music here, only realistic sounds. The first mix, with a sound on every movement plus rain, room and crowd beds, was rejected as noise. The direction asked for is subtle: about ten key sounds (bell, tap, cup, alert, a few far fireworks, the sign) with real silence between them, no beds, and a soft level (peaks near -10 dB, not mastered to -14 LUFS; louder mixes "felt very loud"). The user then asked for fuller fireworks and a light jingle over the ending only. Ask about music before scoring the next film.
 
 ## Writing rule: no gendered pronouns
 
@@ -160,3 +176,22 @@ The user drops reference videos, ElevenLabs audio, reference screenshots/PDFs an
 ## Apple Pay is live in India
 
 - Apple Pay is live in India. Never say or imply it is not, and never build a post on the idea that Apple Wallet does not work in India. The old playbook line saying so was wrong. Show Apple Wallet and Google Wallet with equal weight. Check any market fact with the user before it goes into a post.
+
+## Writing rule: easy language in every post
+
+- Use easy, everyday English in every post (slides, captions, scripts): short sentences, common words, one idea at a time. Say "34 out of 100 got the prize", not "the head-start group won".
+- If a post names a brand Indian owners may not know, say what it is and what it sells on the first slide.
+
+## Lessons from the January 2027 carousels (style chosen by the user)
+
+- The user compared five new looks (3D clay, matchbox art, giant type, phone screens, retro game) with the object style and chose to **keep the object style**. Don't propose a new look unless asked; put the effort into better ideas.
+- What made posts stronger: one object that carries the fact (a burrito that is 20% unwrapped, foam towers drawn to scale) and a character or object that returns on the last slide (the spider on the app poster ends up in the unused mug).
+- Type, objects and grounds used: Lilita One + Pacifico (yellow, blue); Bricolage Grotesque + Space Mono (lilac, violet); Alfa Slab One + Reenie Beanie (green, cream); Unbounded + Covered By Your Grace (mint, coral). Pick others next time.
+
+## Lessons from the salon and grocery single images (2027-01)
+
+- The user rejected drawn cartoon objects, chunky rounded letters and candy colours as "too cartoonish and childish". Keep the object style (one object carries the idea, one bold ground, few words), but make it grown up: a **real photographed object** cut out onto the ground, elegant serif type with one italic accent, and deep or muted colours (clay rose, dusty blue, bottle green).
+- Photos: `images.pexels.com/photos/<id>/pexels-photo-<id>.jpeg` downloads here; find ids with a web search on pexels.com (its search pages are blocked). Cut out with the `isnet-general-use.onnx` model from the rembg GitHub release. Write the photo id in `build.py` and `copy.md`.
+- Put the joke on the object in a small, realistic way: a pen note on a label, a ₹0 price tag.
+- Content: the user rejected wordplay posts (shampoo "repeat", the blow-dry, a free slice of cheese). Start from something the owner deals with every week (a discount day, packing the bag, small bills, the quiet month after wedding season) and leave the owner with something useful.
+- **Style decision that replaces the photo and serif-poster direction above:** the user rejected photo cut-outs on gradient grounds (and the roses). Single images use the same look as the salon and grocery carousels: refined paper and print objects drawn in code (diary, bills, invitation, paper bag, phone), DM Serif Display + Allura on teal or blush for salons, Archivo Black + Permanent Marker on navy or cream for grocery, Poppins for small lines. Keep this look for these two series and change only the object and the idea.

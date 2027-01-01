@@ -1,0 +1,8 @@
+// node run.js <shot,shot..> <step> : renders frames/<shot>_<k>.jpg
+const {chromium}=require('playwright');const http=require('http'),fs=require('fs'),path=require('path');const shots=process.argv[2].split(',').map(Number),step=+(process.argv[3]||1),only=process.argv[4]!==undefined?process.argv[4].split(',').map(Number):null;
+const ty={'.js':'text/javascript','.html':'text/html','.png':'image/png','.woff2':'font/woff2'};fs.mkdirSync('frames',{recursive:true});
+const sv=http.createServer((q,r)=>{const f=path.join(__dirname,q.url.split('?')[0]);if(!fs.existsSync(f)){r.writeHead(404);return r.end()}r.writeHead(200,{'content-type':ty[path.extname(f)]||'application/octet-stream'});fs.createReadStream(f).pipe(r)}).listen(0,async()=>{const PT=sv.address().port;
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader','--ignore-gpu-blocklist']});
+for(const s of shots){const p=await b.newPage({viewport:{width:1080,height:1920}});p.on('console',m=>/Driver/.test(m.text())||console.log(s,m.text().slice(0,300)));p.on('pageerror',e=>console.log('ERR',s,e.message));await p.goto(`http://localhost:${PT}/film.html?f=${s}`);await p.waitForFunction(()=>document.title.startsWith('done'),null,{timeout:60000});const n=await p.evaluate(()=>nF);const t0=Date.now();let c=0;
+for(let k=0;k<n;k++){if(only?!only.includes(k):k%step)continue;const d=await p.evaluate(k=>renderAt(k),k);fs.writeFileSync(`frames/${s}_${String(k).padStart(3,'0')}.jpg`,Buffer.from(d.split(',')[1],'base64'));c++}
+console.log('shot',s,c,'frames',((Date.now()-t0)/1000).toFixed(1)+'s');await p.close()}await b.close();process.exit()});
