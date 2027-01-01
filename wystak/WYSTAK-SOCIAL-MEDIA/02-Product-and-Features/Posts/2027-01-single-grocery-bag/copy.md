@@ -4,7 +4,7 @@ Status: design draft, waiting for approval. Single image, 1080×1350. Objective:
 
 | Headline | Small line | Visual |
 |---|---|---|
-| Bag not packed yet? Your customer already has 20 points. | Scan their pass. The points show on their lock screen within seconds. No app needed. | A real paper bag with vegetables still beside it, and a phone showing "+20 points" |
+| Bag not packed yet? Your customer already has 20 points. | Scan their pass. The points show on their lock screen within seconds. No app needed. | A paper bag marked "still packing...", and a phone that already shows "+20 points" |
 
 ## Caption
 
@@ -18,10 +18,10 @@ DM us "STACK" to see it.
 
 ## Alt text
 
-A paper bag of vegetables next to a phone. The lock screen says Marigold Lane Grocers, plus 20 points. Headline: Bag not packed yet? Your customer already has 20 points.
+A paper grocery bag with leaves, milk and bread, next to a phone. The lock screen says Marigold Lane, plus 20 points. Headline: Bag not packed yet? Your customer already has 20 points.
 
 ## Truth check
 
-Claims are the allowed ones: scan, lock screen within seconds, no app. Marigold Lane Grocers and the points are made up; the post says "Example store". Photo: Pexels 31031843 (the drink in the bag was recoloured to look like oil).
+Claims are the allowed ones: scan, lock screen within seconds, no app. Marigold Lane Grocers and the points are made up; the post says "Example store".
 
 Rebuild with `python3 build.py` in this folder.

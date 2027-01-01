@@ -4,7 +4,7 @@ Status: design draft, waiting for approval. Single image, 1080×1350. Objective:
 
 | Headline | Small line | Visual |
 |---|---|---|
-| Don't lose your wedding season clients in February. | Give them your pass today. See who comes back. DM us "STACK". | Dried roses with a tag: "Bridal hair, 12 December. Next visit: ?" |
+| Don't lose your wedding season clients in February. | Give them your pass today. See who comes back. DM us "STACK". | A wedding-style invitation: "You're invited back for your next visit, February", with the salon's pass beside it |
 
 ## Caption
 
@@ -18,10 +18,10 @@ DM us "STACK" to set up your salon's pass.
 
 ## Alt text
 
-Dried pink roses with an appointment tag. The tag says Bridal hair, 12 December, next visit, question mark. Headline: Don't lose your wedding season clients in February.
+A teal and gold invitation that says: The wedding is over. You're invited back for your next visit to The Saffron Room, February. A purple salon pass with 120 points is beside it. Headline: Don't lose your wedding season clients in February.
 
 ## Truth check
 
-The appointment is made up; the post says "Example appointment". Photo: Pexels 33448490.
+The Saffron Room and the points are made up; the post says "Example salon".
 
 Rebuild with `python3 build.py` in this folder.
